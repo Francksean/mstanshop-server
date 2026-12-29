@@ -51,6 +51,7 @@ App runs on `http://localhost:8080`. Swagger UI at `/swagger-ui.html`, OpenAPI J
 - `promo/` — promo codes / category promotions
 - `review/` — product reviews
 - `stock/` — scheduled low-stock alert job (`StockAlertScheduler`, cron via `app.stock.alert-cron`)
+- `health/` — public `GET /api/health` (checks DB) for uptime monitoring
 - `common/` — cross-cutting concerns, shared by all features (see below)
 
 `common/` holds infrastructure used across features:
